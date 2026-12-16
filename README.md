@@ -2,7 +2,7 @@
 
 Static recreation of the BuCarr website (Carbono carbon-fibre calibration plates, Landsberg am Lech). The previous host could not export the site, so this version is plain HTML and CSS, with no build step and no third-party trackers.
 
-It is meant to be published with GitHub Pages from the root of the `main` branch, including as a project site such as `https://mabc80.github.io/bucarr.com/`. Links are relative, so they keep working under that subpath. There is no `CNAME` file: `bucarr.com` stays on the current host until the domain is moved.
+It is published with GitHub Pages from the root of the `main` branch. The custom domain is `bucarr.com`, hosted on GitHub Pages, while the domain registration stays at Wix. The `CNAME` file contains `bucarr.com`. Links are relative, so they also keep working on the project-site preview at `https://mabc80.github.io/bucarr.com/`.
 
 ## Pages
 
@@ -25,6 +25,7 @@ The directory `index.html` files keep the old paths (`/anwendungen`, `/kontakt`,
 - `js/kontakt.js` — sends the contact form through Web3Forms
 - `assets/` — images saved from the previous site (logos, product photos, application figures, favicon)
 - `llms.txt`, `robots.txt`, `sitemap.xml` — discovery files; canonical URLs use `https://bucarr.com`
+- `CNAME` — tells GitHub Pages to serve the site at `bucarr.com`
 - `.nojekyll` — tells GitHub Pages to serve the files as they are
 
 Headings use Nunito Sans and body text uses Zilla Slab, loaded from Google Fonts, in place of the Museo fonts on the previous site.
